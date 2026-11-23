@@ -60,7 +60,7 @@ I transform raw, multi-million-row transactional datasets into structured relati
 * Developed a Python customer health scoring workflow to classify active subscribers into prioritized retention tiers.
 * Delivered an executive Power BI dashboard tracking **$186K in Active MRR**, churn drivers, and at-risk revenue segments.
 
-### 3. [Olist E-Commerce Customer & Logistics Analytics](https://github.com/sahudkrum783-sketch/YOUR_OLIST_REPO_NAME)
+### 3. [Olist E-Commerce Customer & Logistics Analytics](https://github.com/sahudkrum783-sketch/olist-ecommerce-analytics)
 **Stack:** `PostgreSQL` • `Python (Pandas, NumPy, NLP)` • `Power BI (DAX)` • `RFM Segmentation` • `Sentiment Analysis`
 
 * Consolidated and modeled **100,000+ e-commerce order records** across **8 relational PostgreSQL tables** into an analysis-ready star schema.
